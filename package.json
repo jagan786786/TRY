@@ -1,0 +1,17 @@
+{
+  "name": "folder-transfer",
+  "version": "1.0.0",
+  "description": "Upload a folder, get a unique URL, download it from anywhere.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.0.0",
+    "archiver": "^7.0.1",
+    "nanoid": "^3.3.7",
+    "cloudinary": "^2.5.1",
+    "dotenv": "^16.4.5"
+  }
+}
